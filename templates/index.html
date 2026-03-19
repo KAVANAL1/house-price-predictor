@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Predictor</title>
+</head>
+<body>
+
+    <h2>House Price Prediction</h2>
+
+    <form action="/predict" method="post">
+
+        <label>Neighborhood:</label><br>
+        <input type="text" name="neighborhood"><br><br>
+
+        <label>Area (sq ft):</label><br>
+        <input type="text" name="area"><br><br>
+
+        <label>Bathrooms:</label><br>
+        <input type="text" name="bathrooms"><br><br>
+
+        <label>Bedrooms:</label><br>
+        <input type="text" name="bedrooms"><br><br>
+
+        <input type="submit" value="Predict">
+    </form>
+
+    <h3>{{ prediction_text }}</h3>
+
+</body>
+</html>
